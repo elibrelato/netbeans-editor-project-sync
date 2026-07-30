@@ -53,7 +53,7 @@
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>3.14.1</version>
                 <configuration>
-                    <release>25</release>
+                    <release>11</release>
                     <proc>full</proc> <!-- tells the compiler to run annotation processors during compilation -->
                 </configuration>
             </plugin>
@@ -138,7 +138,7 @@
     </dependencies>
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <netbeans.version>RELEASE280</netbeans.version>
+        <netbeans.version>RELEASE170</netbeans.version>
     </properties>
 
     <profiles>
